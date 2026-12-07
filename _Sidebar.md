@@ -1,8 +1,14 @@
-**[Home](Home)**
+**[🏠 Home](Home)**
+
+**[🌐 Website](https://ghpages.cielocloud.org/)**
 
 - [User Guide](User-Guide)
+- [Screenshots](Screenshots)
 - [Changelog](Changelog)
-- [Website](Website)
+
+**For maintainers**
+
+- [Website Setup](Website-Setup)
 - [Releasing](Releasing)
 
-[Repository](https://github.com/qrussell/integrate-github-pages) · [Releases](https://github.com/qrussell/integrate-github-pages/releases)
+[⬇️ Download](https://github.com/qrussell/integrate-github-pages/releases/latest) · [Repository](https://github.com/qrussell/integrate-github-pages) · [Issues](https://github.com/qrussell/integrate-github-pages/issues)
