@@ -1,0 +1,81 @@
+# Changelog
+
+## Unreleased
+
+### Documentation
+
+- **User guide brought up to date with 0.2.9.** It now explains how Auto chooses an engine, the option that keeps the site's menu bar in view, recipes for each kind of site, and troubleshooting for a missing or scrolling menu bar, a frame that doesn't grow, and Divi headers. The readme, the `readme.txt` FAQ and the project website point to it.
+
+## 0.2.9 (2026-12-06)
+
+Fixes for Mirrored apps of sites that mention the plugin and for menu bars outside <main>.
+
+### Fixes
+
+- **The site's menu bar shows in Blended inline and Isolated** when it is kept as the section menu, shown as is, or kept in view. With an automatic content selector the plugin took only the page's `<main>`, which left out the site's header and menu bar; it now takes the whole page in those cases.
+- **Mirrored apps of sites that mention the plugin.** If a site's text mentioned `igp-child.js`, the copy didn't get the plugin's helper script, so the frame didn't grow to fit the site and its menu options didn't work. Only a real script tag counts now.
+
+## 0.2.8 (2026-12-06)
+
+A quick fix for a bug in 0.2.7. Update right away if you use iframe or Mirrored app embeds.
+
+### Fixes
+
+- **Frames size to their content again.** In 0.2.7, iframe and Mirrored app embeds stopped growing to fit the site and kept only the window's height, with a scrollbar of their own, so the WordPress page hardly scrolled and its header seemed to stay put.
+
+## 0.2.7 (2026-12-06)
+
+An option to keep the site's menu bar in view, fixes for headings and sticky menus, and translation support.
+
+### New
+
+- **Keep the site's menu bar in view.** With "The site's own menu" set to *Show everything*, a new option keeps the site's menu bar at the top while visitors scroll, even if the site doesn't make it sticky itself. Works in every engine; a Seamless iframe of another site needs the plugin's helper script in that site, as for the other menu options.
+
+### Fixes
+
+- **The site's own sticky menu bar stays in view** when a Seamless iframe or Mirrored app shows the site as on GitHub Pages. A frame grows to fit its content and never scrolls, so the bar now follows the WordPress page's scrolling, as the kept section menu does.
+- **Spacing in *Use it on a page*.** When the Preview, Compare side by side and Sync now buttons wrap onto more than one line, the lines no longer touch.
+- **Original really is original in Blended inline.** The theme's plain heading, paragraph and link styles (for example Divi's heading colour and font) no longer reach text that the site doesn't style itself.
+
+### Under the hood
+
+- **Ready for translation.** The plugin now ships a translation template, `languages/integrate-github-pages.pot`.
+- **Clearer readme.** `readme.txt` now lists the outside connections the plugin makes (the sites you embed and GitHub for updates), what it stores, and an upgrade notice for each version.
+- **The plugin header names its update source** (`Update URI`), so WordPress never offers an unrelated plugin from WordPress.org with a similar name as an update.
+- Checks run on PHP 7.4, 8.3 and 8.5 on both GitLab and GitHub, and GitHub now checks every change to `main`, not only releases.
+
+## 0.2.6 (2026-12-05)
+
+First release on GitHub, so WordPress sites can update to it. The plugin is the same as 0.2.5, which was only released on GitLab. For everything the plugin does, see 0.2.5 in the [changelog](https://github.com/qrussell/integrate-github-pages/blob/main/CHANGELOG.md).
+
+### Under the hood
+
+- A unit test now passes on every supported PHP version (PHP 8.3 writes quotes in a style attribute differently from PHP 8.4 and later).
+
+## 0.2.5 (2026-12-05)
+
+First public test release.
+
+### New
+
+- **Saved pages.** Add a GitHub Pages URL under *GitHub Pages* in the WordPress admin and copy its shortcode, `[ghpages id="3"]`.
+- **Four engines, per page.** *Isolated* puts the page into the WordPress page inside a Shadow DOM, so the site's styles and the theme's can't affect each other. *Blended inline* puts it in with its CSS limited to the embed, and can run its scripts. *Seamless iframe* runs the site as it is, in a frame that sizes itself and takes on the theme. *Auto* (the default) uses the iframe for pages with scripts and Isolated for the rest.
+- **Blend with the theme: Original, Balanced or Theme.** Original keeps the site exactly as on GitHub Pages. Balanced swaps only its main body and heading fonts for the theme's. Theme also takes on the theme's text, heading and link colours and drops the site's background. There is a site-wide default, and each page can choose its own. The theme's values are read from the page automatically, or can be fixed under Settings.
+- **Side-by-side preview.** Compare the embed with the original site, and switch blend levels and engines in the preview.
+- **Full-width pages without a builder.** *Create page* makes a draft WordPress page with the "GitHub Page: full width" template: your theme's header and footer, and the site across the whole browser width between them. Works with Divi 4 and 5, other classic themes and block themes.
+- **Fast and resilient: visitors never wait on GitHub.** Each saved page keeps its last good copy in the WordPress database, and a background job refreshes a few pages per hourly run (every 12 hours per page by default). If GitHub Pages is down or a refresh fails (connection error, error status, empty page, missing stylesheet), visitors keep the last good copy and the admin shows the error. Unchanged pages aren't rewritten. *Sync now* refreshes a page on demand.
+- **Mirrored app engine for interactive sites.** A copy of the site (pages, scripts, styles, images, fonts) is kept in `uploads/ghpages/` and runs unchanged in a seamless frame from your own site's address, with no script needed in the GitHub Pages site. A new copy replaces the old one only when it downloaded completely; the previous copy is kept as a backup. Only static file types are saved, the folder refuses to run PHP, and there are limits on files, size and time. Needs "Trust this site's scripts". Auto uses it for pages with scripts.
+- **The site's own menu as the section menu.** For each saved page, choose what happens to the site's own menu: hide it, show everything as on GitHub Pages, or keep its menu bar as the page's section menu. Kept, it stays in view just below your WordPress menu and its links scroll the WordPress page: your WordPress menu goes to other pages, the site's menu moves around this one. Page banners always stay. Links to other sites, and in a Mirrored app links to the rest of your WordPress site, open in the whole window instead of inside the frame.
+- **More section menu looks:** left, center or right alignment, and Underline, Outline, Segmented and Bar styles next to Theme, Pills and Tabs, each with a site-wide default and a per-page choice. On phones the menu scrolls sideways instead of wrapping.
+- **Light and dark mode.** For sites that have both looks: follow the visitor's device, add a light/dark button that remembers each visitor's choice, or always use one. The plugin tells the site through its `<html>` element (class `dark` or `light`, `data-theme`, `color-scheme`; Tailwind's `darkMode: 'class'` works as is) and an `igp:scheme` event. Isolated and Blended embeds get the same classes on their wrapper, so the site's `html.light …` / `html[data-theme=dark] …` rules follow the chosen mode, and a Seamless iframe gets an `igp:scheme` message each time it loads. Mirrored apps get it before the page shows. Site-wide default and per-page choice; shortcode `scheme="auto|toggle|light|dark|site"`.
+- **The theme's menus stay on top.** Embeds and the section menu stay below the theme's header and its dropdown menus.
+- **No double menus.** The site's own header, menu and footer are hidden by default, in both modes.
+- **Multisite and translations.** Deleting the plugin cleans up every site of a network (saved pages, copies, locks, cached data and scheduled jobs), and it is ready for translation (`languages/` folder).
+- **Never an error for visitors.** If inline loading fails, the page is shown in an iframe instead, and logged-in editors see a notice saying why. The admin list shows the last error.
+- **Or only the theme's styles.** The site's own CSS can be left out entirely.
+- **Auto-height iframes** when the GitHub Pages site includes `igp-child.js`.
+- **Section menu.** An optional menu above the embed, built from the site menu's section links or the page's headings, that smoothly scrolls to each section. It can stay visible while scrolling and clears Divi's fixed header. Its style (theme, pills or tabs) has a site-wide default and can be changed per page. `[ghpages_menu id="3"]` places it on its own.
+- **Works in any builder.** A native Divi 5 module, a Divi 4 module (converted automatically by Divi 5), a block for the block editor, an Elementor widget and a classic widget.
+- **HTML snippet for builders without shortcodes:** `<div data-ghpages="3"></div>`.
+- `igp_render()` for theme templates, and a REST endpoint (`/wp-json/igp/v1/embed/3`).
+- **Documentation.** A readme, a user guide covering every setting and shortcode option, a guide to the project website, and contributing, security and issue templates for the GitHub repository.
