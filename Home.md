@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="https://ghpages.cielocloud.org/"><img src="https://raw.githubusercontent.com/qrussell/integrate-github-pages/c4c8919ca7abb95c8232552bbc0a558596ce5f9f/docs/images/website.png" alt="The Integrate GitHub Pages website: Embed GitHub Pages, or any website, seamlessly in WordPress" width="900"></a>
+  <a href="https://ghpages.cielocloud.org/"><img src="https://raw.githubusercontent.com/qrussell/integrate-github-pages/74fff4ccd8d11af07467414c623aac4f76d1e4b7/docs/images/website.png" alt="The Integrate GitHub Pages website: Embed GitHub Pages, or any website, seamlessly in WordPress" width="900"></a>
 </p>
 
 <h1 align="center">🧩 Integrate GitHub Pages</h1>
@@ -19,7 +19,7 @@ Your apps and docs live on GitHub Pages. Your audience lives on WordPress. Paste
 
 | On GitHub Pages: its own header, menu and footer | On your WordPress page: one menu, your theme's fonts |
 |---|---|
-| ![An example project site with its own header, menu and footer](https://raw.githubusercontent.com/qrussell/integrate-github-pages/c4c8919ca7abb95c8232552bbc0a558596ce5f9f/docs/images/before-original-site.png) | ![The same site on a WordPress page in the theme's fonts, with a section menu](https://raw.githubusercontent.com/qrussell/integrate-github-pages/c4c8919ca7abb95c8232552bbc0a558596ce5f9f/docs/images/after-embedded-page.png) |
+| ![An example project site with its own header, menu and footer](https://raw.githubusercontent.com/qrussell/integrate-github-pages/74fff4ccd8d11af07467414c623aac4f76d1e4b7/docs/images/before-original-site.png) | ![The same site on a WordPress page in the theme's fonts, with a section menu](https://raw.githubusercontent.com/qrussell/integrate-github-pages/74fff4ccd8d11af07467414c623aac4f76d1e4b7/docs/images/after-embedded-page.png) |
 
 ## ✨ Why people use it
 
@@ -34,13 +34,13 @@ Your apps and docs live on GitHub Pages. Your audience lives on WordPress. Paste
 
 | 1. Add the site's address | 2. Copy the shortcode | 3. Place it on any page |
 |---|---|---|
-| ![Adding a saved page: a name, the address and the engine](https://raw.githubusercontent.com/qrussell/integrate-github-pages/c4c8919ca7abb95c8232552bbc0a558596ce5f9f/docs/images/add-page.png) | <img src="https://raw.githubusercontent.com/qrussell/integrate-github-pages/c4c8919ca7abb95c8232552bbc0a558596ce5f9f/docs/images/use-it-on-a-page.png" alt="The Use it on a page box with the shortcode, HTML snippet, PHP line and buttons" width="160"> | ![The shortcode in a Shortcode block in the block editor](https://raw.githubusercontent.com/qrussell/integrate-github-pages/c4c8919ca7abb95c8232552bbc0a558596ce5f9f/docs/images/shortcode-block.png) |
+| ![Adding a saved page: a name, the address and the engine](https://raw.githubusercontent.com/qrussell/integrate-github-pages/74fff4ccd8d11af07467414c623aac4f76d1e4b7/docs/images/add-page.png) | <img src="https://raw.githubusercontent.com/qrussell/integrate-github-pages/74fff4ccd8d11af07467414c623aac4f76d1e4b7/docs/images/use-it-on-a-page.png" alt="The Use it on a page box with the shortcode, HTML snippet, PHP line and buttons" width="160"> | ![The shortcode in a Shortcode block in the block editor](https://raw.githubusercontent.com/qrussell/integrate-github-pages/74fff4ccd8d11af07467414c623aac4f76d1e4b7/docs/images/shortcode-block.png) |
 
 The [User Guide](User-Guide#1-getting-started) walks through it step by step, with [recipes for each kind of site](User-Guide#recipes-which-setup-for-which-site).
 
 ## 👀 See it side by side
 
-![Compare side by side: the embed on a WordPress page next to the original on GitHub Pages, with links to try every blend level and engine](https://raw.githubusercontent.com/qrussell/integrate-github-pages/c4c8919ca7abb95c8232552bbc0a558596ce5f9f/docs/images/compare-side-by-side.png)
+![Compare side by side: the embed on a WordPress page next to the original on GitHub Pages, with links to try every blend level and engine](https://raw.githubusercontent.com/qrussell/integrate-github-pages/74fff4ccd8d11af07467414c623aac4f76d1e4b7/docs/images/compare-side-by-side.png)
 
 **[More screenshots →](Screenshots)**
 
