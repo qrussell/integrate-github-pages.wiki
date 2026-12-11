@@ -1,1 +1,1 @@
-This wiki is generated from the repository's [docs](https://github.com/qrussell/integrate-github-pages/tree/main/docs) at commit `74fff4c`. Edits made here are overwritten on the next update: change the files in the repository instead.
+This wiki is generated from the repository's [docs](https://github.com/qrussell/integrate-github-pages/tree/main/docs) at commit `4b581d9`. Edits made here are overwritten on the next update: change the files in the repository instead.
